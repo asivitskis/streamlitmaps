@@ -95,7 +95,7 @@ with col2:
     basemap_choice = st.selectbox(
         "Select a basemap:",
         list(leafmap.basemaps.keys()),
-        index=list(leafmap.basemaps.keys()).index("CartoDB.VoyagerLabelsUnder")
+        index=list(leafmap.basemaps.keys()).index("OpenStreetMap")
     )
 
     st.markdown("---")
